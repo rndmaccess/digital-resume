@@ -24,9 +24,8 @@ html, body {
     display: flex;
     flex-direction: column;
 
-    max-width: 100%;
-    width: 100%;
-    height: auto;
+    width: calc(100% - 2rem);
+    max-width: 32rem;
 
     background-color: #C1C1C1;
     border: 1px solid #202020;
@@ -55,9 +54,9 @@ html, body {
 .top-content-wrapper {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 
     flex-direction: column;
-    align-items: center; /* Center image on mobile */
 
     gap: 1rem;
 }
@@ -86,7 +85,7 @@ html, body {
     display: flex;
     justify-content: center;
     background-color: #303030;
-    margin: 0.5rem auto;
+    margin: 1rem auto;
     padding: 0.5rem;
     text-align: center;
     color: white;
@@ -110,14 +109,11 @@ html, body {
 }
 
 /* Desktop properties */
-@media (min-width: 768px) {
-    .sidebar-content {
-        max-width: 60%;
-    }
-}
-
-/* Desktop properties */
 @media (min-width: 1024px) {
+    .sidebar-content {
+        width: 30%;
+    }
+
     .top-content-wrapper {
         flex-direction: row;
         align-items: flex-start;
@@ -127,7 +123,8 @@ html, body {
         max-width: 62.5%;
     }
 
-    .sidebar-content {
-        max-width: 30%;
+    .main-content {
+        width: 70%;
+        max-width: 70%;
     }
 }
