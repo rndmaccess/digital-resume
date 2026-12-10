@@ -1,7 +1,11 @@
 html, body {
     font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     min-height: 100vh;
-    font-size: 1.125rem;
+    font-size: 1rem;
+
+    /* Prevent artificial scaling for mobile */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 .main-content {
@@ -27,8 +31,8 @@ html, body {
     background-color: #C1C1C1;
     border: 1px solid #202020;
 
-    padding: 1.5rem;
-    font-size: 1.5rem;
+    padding: 1rem;
+    font-size: 1rem;
 }
 
 .sidebar-content th {
@@ -55,18 +59,18 @@ html, body {
     flex-direction: column;
     align-items: center; /* Center image on mobile */
 
-    gap: 2.5rem;
+    gap: 1rem;
 }
 
 .container {
     max-width: 90%;
-    margin: 2.5rem auto;
-    padding: 2.5rem;
+    margin: 1rem auto;
+    padding: 1rem;
 
     display: flex;
     justify-content: space-between;
     flex-direction: column;
-    gap: 2.5rem;
+    gap: 1rem;
 
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
 }
@@ -123,12 +127,7 @@ html, body {
         max-width: 62.5%;
     }
 
-    body {
-        font-size: 1rem;
-    }
-
     .sidebar-content {
         max-width: 30%;
-        font-size: 1rem;
     }
 }
