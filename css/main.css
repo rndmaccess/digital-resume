@@ -26,7 +26,7 @@ html, body {
     display: flex;
     flex-direction: column;
 
-    width: calc(100% - 2rem);
+    width: 100%;
     max-width: 32rem;
 
     background-color: #C1C1C1;
